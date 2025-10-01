@@ -1,0 +1,204 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.5;
+    background-color: #eee;
+    margin: 0;
+    padding: 0;
+}
+
+
+#cv-a4-page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 30px auto;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 25px; 
+    box-sizing: border-box;
+    font-size: 10.5pt; 
+    color: #333;
+}
+
+
+#header {
+    text-align: center;
+    background-color: #007bff; 
+    color: white;
+    padding: 20px 0;
+    margin: -25px -25px 20px -25px; 
+}
+
+.name {
+    font-size: 2.2em;
+    margin: 0;
+    font-weight: 700;
+}
+
+.job-title {
+    font-size: 1.1em;
+    margin: 5px 0 0 0;
+    font-weight: 400;
+}
+
+
+#main-content-area {
+    display: flex;
+    gap: 20px;
+}
+
+
+#sidebar {
+    flex: 0 0 30%; 
+    padding-right: 15px;
+    border-right: 1px solid #ddd;
+}
+
+
+#main-column {
+    flex: 1; 
+}
+
+
+.photo-container {
+    text-align: center; 
+    margin-bottom: 20px;
+}
+
+.profile-photo {
+    width: 100px; 
+    height: 100px; 
+    object-fit: cover; 
+    border-radius: 50%; /* Ảnh tròn */
+    border: 3px solid #007bff; 
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+    display: block;
+    margin: 0 auto;
+}
+
+.section h2 {
+    font-size: 1.1em;
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+
+.section {
+    margin-bottom: 20px;
+}
+
+
+.contact-info ul {
+    list-style: none;
+    padding: 0;
+    font-size: 0.95em;
+}
+.contact-info li {
+    margin-bottom: 8px;
+}
+.icon {
+    font-weight: 600;
+    margin-right: 5px;
+}
+.contact-info a {
+    color: #333;
+    text-decoration: none;
+}
+.contact-info a:hover {
+    color: #007bff;
+}
+
+
+.entry {
+    margin-bottom: 15px;
+}
+
+.title-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.entry h3 {
+    font-size: 1em;
+    color: #000;
+    margin: 0;
+    font-weight: 600;
+}
+
+.organization {
+    font-style: italic;
+    color: #555;
+    margin: 2px 0 5px 0;
+}
+
+.date {
+    font-style: italic;
+    font-size: 0.9em;
+    color: #777;
+}
+
+.achievements {
+    padding-left: 15px;
+    margin-top: 5px;
+    font-size: 0.95em;
+}
+.achievements li {
+    margin-bottom: 3px;
+}
+
+
+.skill-group h3 {
+    font-size: 0.95em;
+    color: #555;
+    margin: 10px 0 3px 0;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.skill-group p {
+    margin: 0 0 10px 0;
+    font-size: 0.95em;
+}
+
+
+@media print {
+    body {
+        margin: 0;
+        padding: 0;
+        background: white !important;
+        -webkit-print-color-adjust: exact;
+        color-adjust: exact;
+    }
+
+    #cv-a4-page {
+        margin: 0;
+        min-height: auto;
+        box-shadow: none;
+        padding: 1cm; 
+        width: 100%;
+        height: 277mm; 
+        overflow: hidden;
+    }
+
+    #header {
+        background-color: #007bff !important;
+    }
+
+    #print-button {
+        display: none;
+    }
+
+    a {
+        text-decoration: none;
+        color: inherit;
+    }
+    
+    .profile-photo {
+        border: 2px solid #000 !important;
+        box-shadow: none !important;
+    }
+}

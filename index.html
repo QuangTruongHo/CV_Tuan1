@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Front-end Developer - Hồ Quang Trường</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="cv-a4-page">
+        <header id="header">
+            <h1 class="name">HỒ QUANG TRƯỜNG</h1>
+            <p class="job-title">FRONT-END DEVELOPER</p>
+        </header>
+
+        <div id="main-content-area">
+            
+            <aside id="sidebar">
+                
+                <div class="photo-container">
+                    <img src="anh-truong.jpg" alt="Ảnh 3X4" class="profile-photo">
+                </div>
+                
+                <section class="contact-info section">
+                    <h2>LIÊN HỆ</h2>
+                    <ul>
+                        <li><span class="icon">📧</span> 22t1020488@husc.edu.vn</li>
+                        <li><span class="icon">📞</span> (+84) 123 456 789</li>
+                        <li><span class="icon">📍</span> Thành phố Huế</li>
+                        <li><span class="icon">🔗</span> <a href="https://github.com/truonghoquang" target="_blank">github.com/truonghoquang</a></li>
+                        <li><span class="icon">🔗</span> <a href="#" target="_blank">linkedin.com/in/...</a></li>
+                    </ul>
+                </section>
+
+                <section class="skills section">
+                    <h2>KỸ NĂNG CÔNG NGHỆ</h2>
+                    <div class="skill-group">
+                        <h3>NGÔN NGỮ LẬP TRÌNH</h3>
+                        <p>HTML5, CSS3, JavaScript</p>
+                    </div>
+                    <div class="skill-group">
+                        <h3>FRAMEWORK & THƯ VIỆN</h3>
+                        <p>ReactJS</p>
+                    </div>
+                    <div class="skill-group">
+                        <h3>CÔNG CỤ & KHÁC</h3>
+                        <p>Git/GitHub, Figma, Responsive Design, REST API integration</p>
+                    </div>
+                </section>
+
+                <section class="language-skills section">
+                    <h2>NGÔN NGỮ</h2>
+                    <p class="award-item">Tiếng Anh: B1 </p>
+                    <p class="award-item">Tiếng Việt: Bản ngữ</p>
+                </section>
+            </aside>
+
+            <main id="main-column">
+                <section class="summary section">
+                    <h2>TÓM TẮT MỤC TIÊU</h2>
+                    <p>
+                        Sinh viên năm 4 chuyên ngành Công Nghệ Phần Mềm tại Đại học Huế với niềm đam mê sâu sắc về Front-end Development. Có kiến thức vững chắc về HTML, CSS và JavaScript, cùng kinh nghiệm thực tế qua các dự án cá nhân sử dụng ReactJS. Tìm kiếm vị trí thực tập để đóng góp vào môi trường chuyên nghiệp và phát triển kỹ năng lập trình giao diện người dùng.
+                    </p>
+                </section>
+
+                <section class="experience section">
+                    <h2>DỰ ÁN VÀ THỰC HÀNH</h2>
+                    
+                    <div class="entry">
+                        <div class="title-row">
+                            <h3>Dự Án: Website Quản Lý Bán Hàng</h3>
+                            
+                        </div> 
+                        <p class="organization">Dự án cá nhân | Phát triển trong 4 tháng</p>
+                        <ul class="achievements">
+                            <li>Xây dựng toàn bộ giao diện người dùng (UI) bằng ReactJS và Styled Components.</li>
+                            <li>Tích hợp API REST để lấy dữ liệu sản phẩm và xác thực người dùng.</li>
+                        </ul>
+                    </div>
+
+                    <div class="entry">
+                        <div class="title-row">
+                            <h3>Dự Án: Website Portfolio Cá Nhân</h3>
+                        
+                        </div>
+                        <p class="organization">Tự học</p>
+                        <ul class="achievements">
+                            <li>Thiết kế và triển khai giao diện theo tiêu chuẩn Responsive Design (Hiển thị tốt trên Desktop, Tablet, Mobile).</li>
+                            <li>Áp dụng các kỹ thuật tối ưu hóa CSS (như SASS) để tăng tốc độ tải trang.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="education section">
+                    <h2>HỌC VẤN</h2>
+                    <div class="entry">
+                        <div class="title-row">
+                            <h3>Sinh Viên Năm 4 Ngành Công Nghệ Thông Tin</h3>
+                            <span class="date">09/2022 – Hiện tại</span>
+                        </div>
+                        <p class="organization">Đại học Khoa Học - Đại Học Huế</p>
+                        <p>Các môn học liên quan: Cấu trúc dữ liệu và giải thuật, Phát triển Web, Lập trình hướng đối tượng.</p>
+                    </div>
+                </section>
+
+                <section class="experience section">
+                    <h2>KINH NGHIỆM KHÁC </h2>
+                    
+                    <div class="entry">
+                        <div class="title-row">
+                            <h3>Thành viên Ban Kỹ thuật</h3>
+                            <span class="date">09/2023 – Hiện tại</span>
+                        </div>
+                        <p class="organization">CLB Lập Trình của Trường</p>
+                        <ul class="achievements">
+                            <li>Tham gia tổ chức workshop về HTML/CSS cho sinh viên năm nhất.</li>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    
+    <button id="print-button" style="display: block; margin: 20px auto; padding: 10px 20px; cursor: pointer;">In CV (Tối ưu A4)</button>
+
+    <script src="cv.js"></script>
+</body>
+</html>
